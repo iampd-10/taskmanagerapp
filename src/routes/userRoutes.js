@@ -12,13 +12,12 @@ import { verifyController } from "../controllers/verifyController.js";
 
 const userRouter = express.Router();
 
-// Auth routes
-userRouter.post("/register", registerUser);   // register
-userRouter.get("/verify", verifyToken, verifyController);   // verify email
-userRouter.post("/login", loginUser);     // login
-userRouter.put("/update", updateUser);            // update full profile
-userRouter.patch("/update", updateSpecificUser);  // update only some fields
-userRouter.post("/logout", logoutUser);           // logout
-userRouter.delete("/delete", deleteUser);         // delete user
+userRouter.post("/register", registerUser);   
+userRouter.get("/verify", verifyToken, verifyController); 
+userRouter.post("/login", loginUser);     
+userRouter.put("/update", updateUser);            
+userRouter.patch("/update", updateSpecificUser); 
+userRouter.post("/logout", logoutUser);           
+userRouter.delete("/delete", deleteUser);         
 
 export default userRouter;
